@@ -1658,6 +1658,32 @@
       "source_sha256": "99b3290404402f7cce123022be06f36b892906559f2680bb182940132b43590d",
       "body_cjk_count": 8400,
       "source": "public-ledger"
+    },
+    "428d9e60-ce91-8178-843e-fe77d2c263be": {
+      "title": "删掉一个人以后，谁替他承受后果——生成式电影的对象移除与关系责任",
+      "english_title": "After Removing a Person, Who Bears the Consequences? Video Object Removal and Relational Responsibility in Generative Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Video Object Removal"
+      ],
+      "date": "2026-11-30",
+      "slug": "object-removal-relational-responsibility",
+      "last_edited_time": "2026-11-30T07:36:03.131Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-11-30/object-removal-relational-responsibility.md",
+      "notion_url": "https://app.notion.com/p/428d9e60ce918178843efe77d2c263be",
+      "page_id": "428d9e60-ce91-8178-843e-fe77d2c263be",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-11-30/object-removal-relational-responsibility/",
+      "source_sha256": "435b85ae3fcea051d9933e2566b150f3aa7a3cb8659769ca188567a5919430fd",
+      "body_cjk_count": 9107,
+      "source": "public-ledger"
     }
   }
 }

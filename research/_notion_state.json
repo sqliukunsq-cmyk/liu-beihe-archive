@@ -1710,6 +1710,32 @@
       "source_sha256": "fe70a740b84f1dd225dbecd3ca1b7d0f39d49f2fa134b4b46ea985a5e2623202",
       "body_cjk_count": 8612,
       "source": "public-ledger"
+    },
+    "433d9e60-ce91-81aa-b615-d49c6cc72caa": {
+      "title": "一条轨迹何时变成一个角色——生成式电影的对象身份与运动作者性",
+      "english_title": "When Does a Trajectory Become a Character? Object Identity and Motion Authorship in Generative Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Point Tracking"
+      ],
+      "date": "2026-12-11",
+      "slug": "trajectory-objecthood-motion-authorship",
+      "last_edited_time": "2026-12-11T00:14:33.143Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-11/trajectory-objecthood-motion-authorship.md",
+      "notion_url": "https://app.notion.com/p/433d9e60ce9181aab615d49c6cc72caa",
+      "page_id": "433d9e60-ce91-81aa-b615-d49c6cc72caa",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-11/trajectory-objecthood-motion-authorship/",
+      "source_sha256": "c86f34299ea85a4c03871ac0d5177cbd4d8c0a729050e26ef94259448cf823d5",
+      "body_cjk_count": 8265,
+      "source": "public-ledger"
     }
   }
 }

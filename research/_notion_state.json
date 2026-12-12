@@ -1736,6 +1736,32 @@
       "source_sha256": "c86f34299ea85a4c03871ac0d5177cbd4d8c0a729050e26ef94259448cf823d5",
       "body_cjk_count": 8265,
       "source": "public-ledger"
+    },
+    "434d9e60-ce91-810d-97d8-c165b9b853fb": {
+      "title": "没有完整画面，谁还在看——事件相机的变化式见证与非人类显著性",
+      "english_title": "Who Is Still Looking Without a Complete Image? Change-Only Witnessing and Nonhuman Salience in Event-Camera Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Event Camera"
+      ],
+      "date": "2026-12-12",
+      "slug": "change-only-witnessing-event-camera",
+      "last_edited_time": "2026-12-12T00:16:58.573Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-12/change-only-witnessing-event-camera.md",
+      "notion_url": "https://app.notion.com/p/434d9e60ce91810d97d8c165b9b853fb",
+      "page_id": "434d9e60-ce91-810d-97d8-c165b9b853fb",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-12/change-only-witnessing-event-camera/",
+      "source_sha256": "a7b3ca46e1438becdba3462c5751aabd24511da9ee69783e3e7103a8aaf69dd9",
+      "body_cjk_count": 9918,
+      "source": "public-ledger"
     }
   }
 }

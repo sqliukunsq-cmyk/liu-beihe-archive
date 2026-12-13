@@ -774,6 +774,28 @@
       "source_path": "research/sources/2026-12-12/change-only-witnessing-event-camera.md",
       "notion_url": "https://app.notion.com/p/434d9e60ce91810d97d8c165b9b853fb",
       "min_body_cjk": 8000
+    },
+    "435d9e60-ce91-81da-9bfa-ebb883ae7cbf": {
+      "title": "当世界只剩可识别的提示——视觉模型的文化压缩与显著性债务",
+      "english_title": "When the World Becomes Recognizable Cues: Cultural Compression and Salience Debt in Machine Vision",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Vision-Language Models",
+        "Geographic Bias"
+      ],
+      "date": "2026-12-13",
+      "slug": "cultural-compression-salience-debt",
+      "last_edited_time": "2026-12-13T00:38:50.428Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-13/cultural-compression-salience-debt.md",
+      "notion_url": "https://app.notion.com/p/435d9e60ce9181da9bfaebb883ae7cbf",
+      "min_body_cjk": 8000
     }
   }
 }

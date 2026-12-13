@@ -1762,6 +1762,32 @@
       "source_sha256": "a7b3ca46e1438becdba3462c5751aabd24511da9ee69783e3e7103a8aaf69dd9",
       "body_cjk_count": 9918,
       "source": "public-ledger"
+    },
+    "435d9e60-ce91-81da-9bfa-ebb883ae7cbf": {
+      "title": "当世界只剩可识别的提示——视觉模型的文化压缩与显著性债务",
+      "english_title": "When the World Becomes Recognizable Cues: Cultural Compression and Salience Debt in Machine Vision",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Vision-Language Models",
+        "Geographic Bias"
+      ],
+      "date": "2026-12-13",
+      "slug": "cultural-compression-salience-debt",
+      "last_edited_time": "2026-12-13T00:38:50.428Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-13/cultural-compression-salience-debt.md",
+      "notion_url": "https://app.notion.com/p/435d9e60ce9181da9bfaebb883ae7cbf",
+      "page_id": "435d9e60-ce91-81da-9bfa-ebb883ae7cbf",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-13/cultural-compression-salience-debt/",
+      "source_sha256": "6de7b1cb0b901936bde4173f387ef4376bbb90e8b0d47b8e09b5a240101859b4",
+      "body_cjk_count": 8905,
+      "source": "public-ledger"
     }
   }
 }

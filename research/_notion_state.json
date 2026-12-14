@@ -1788,6 +1788,32 @@
       "source_sha256": "6de7b1cb0b901936bde4173f387ef4376bbb90e8b0d47b8e09b5a240101859b4",
       "body_cjk_count": 8905,
       "source": "public-ledger"
+    },
+    "436d9e60-ce91-8132-bfcd-dfa57da3e1cc": {
+      "title": "太阳被移到镜头之后——神经重光照的合成见证与照明作者性",
+      "english_title": "After the Sun Is Moved Beyond the Shot: Synthetic Witnessing and Lighting Authorship in Neural Relighting",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Neural Relighting",
+        "Inverse Rendering"
+      ],
+      "date": "2026-12-14",
+      "slug": "neural-relighting-lighting-authorship",
+      "last_edited_time": "2026-12-14T00:14:53.608Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-14/neural-relighting-lighting-authorship.md",
+      "notion_url": "https://app.notion.com/p/436d9e60ce918132bfcddfa57da3e1cc",
+      "page_id": "436d9e60-ce91-8132-bfcd-dfa57da3e1cc",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-14/neural-relighting-lighting-authorship/",
+      "source_sha256": "dac790f8101d74748fe32bb5191558ebf5bc8fff6d337ff41419db22df9f4806",
+      "body_cjk_count": 9085,
+      "source": "public-ledger"
     }
   }
 }

@@ -818,6 +818,28 @@
       "source_path": "research/sources/2026-12-14/neural-relighting-lighting-authorship.md",
       "notion_url": "https://app.notion.com/p/436d9e60ce918132bfcddfa57da3e1cc",
       "min_body_cjk": 8000
+    },
+    "437d9e60-ce91-81b1-8d8f-e6ed1b5e8b21": {
+      "title": "画面能从这里出现，是否意味着这里曾有一个见证者——三维高斯的视点合成与位置证词",
+      "english_title": "If an Image Can Appear from Here, Was There Ever a Witness? Novel-View Synthesis and Positional Testimony in 3D Gaussian Splatting",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "3D Gaussian Splatting",
+        "Novel View Synthesis"
+      ],
+      "date": "2026-12-15",
+      "slug": "gaussian-splatting-viewpoint-testimony",
+      "last_edited_time": "2026-12-15T01:17:14.895Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-15/gaussian-splatting-viewpoint-testimony.md",
+      "notion_url": "https://app.notion.com/p/437d9e60ce9181b18d8fe6ed1b5e8b21",
+      "min_body_cjk": 8000
     }
   }
 }

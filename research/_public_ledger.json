@@ -840,6 +840,28 @@
       "source_path": "research/sources/2026-12-15/gaussian-splatting-viewpoint-testimony.md",
       "notion_url": "https://app.notion.com/p/437d9e60ce9181b18d8fe6ed1b5e8b21",
       "min_body_cjk": 8000
+    },
+    "438d9e60-ce91-814d-8b2f-cf05b68ca82e": {
+      "title": "一张深度图量出了三米，电影就拥有距离了吗——单目深度估计的尺度证词与空间作者性",
+      "english_title": "If a Depth Map Measures Three Meters, Does Cinema Possess Distance? Scale Testimony and Spatial Authorship in Monocular Depth Estimation",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Monocular Depth Estimation",
+        "Scale Ambiguity"
+      ],
+      "date": "2026-12-16",
+      "slug": "monocular-depth-scale-testimony",
+      "last_edited_time": "2026-12-16T00:10:03.407Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-16/monocular-depth-scale-testimony.md",
+      "notion_url": "https://app.notion.com/p/438d9e60ce91814d8b2fcf05b68ca82e",
+      "min_body_cjk": 8000
     }
   }
 }

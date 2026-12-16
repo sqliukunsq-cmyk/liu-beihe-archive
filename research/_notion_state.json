@@ -1840,6 +1840,32 @@
       "source_sha256": "30893dbe64d60a298e4bc52f97f113ab332a3ab31a2855350f5dfff876beb3d9",
       "body_cjk_count": 9894,
       "source": "public-ledger"
+    },
+    "438d9e60-ce91-814d-8b2f-cf05b68ca82e": {
+      "title": "一张深度图量出了三米，电影就拥有距离了吗——单目深度估计的尺度证词与空间作者性",
+      "english_title": "If a Depth Map Measures Three Meters, Does Cinema Possess Distance? Scale Testimony and Spatial Authorship in Monocular Depth Estimation",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Monocular Depth Estimation",
+        "Scale Ambiguity"
+      ],
+      "date": "2026-12-16",
+      "slug": "monocular-depth-scale-testimony",
+      "last_edited_time": "2026-12-16T00:10:03.407Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-16/monocular-depth-scale-testimony.md",
+      "notion_url": "https://app.notion.com/p/438d9e60ce91814d8b2fcf05b68ca82e",
+      "page_id": "438d9e60-ce91-814d-8b2f-cf05b68ca82e",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-16/monocular-depth-scale-testimony/",
+      "source_sha256": "04e7be6ca8938b845b9135868bcb0f4f0ebc21db87e08224fa55e3a6cfa40e10",
+      "body_cjk_count": 8394,
+      "source": "public-ledger"
     }
   }
 }

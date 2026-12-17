@@ -1866,6 +1866,32 @@
       "source_sha256": "04e7be6ca8938b845b9135868bcb0f4f0ebc21db87e08224fa55e3a6cfa40e10",
       "body_cjk_count": 8394,
       "source": "public-ledger"
+    },
+    "439d9e60-ce91-81da-b1b3-d4a4d965d36c": {
+      "title": "模糊被清除以后，谁还承担那段曝光时间——视频去模糊的运动证词与快门作者性",
+      "english_title": "After Blur Is Removed, Who Bears the Exposure? Motion Testimony and Shutter Authorship in Video Deblurring",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Video Deblurring"
+      ],
+      "date": "2026-12-17",
+      "slug": "deblurring-motion-testimony-shutter-authorship",
+      "last_edited_time": "2026-12-17T00:10:06.919Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-17/deblurring-shutter-authorship.md",
+      "notion_url": "https://app.notion.com/p/439d9e60ce9181dab1b3d4a4d965d36c",
+      "page_id": "439d9e60-ce91-81da-b1b3-d4a4d965d36c",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-17/deblurring-motion-testimony-shutter-authorship/",
+      "source_sha256": "fcd3935bf66d3c905416b92f08532867c4ef9a7216795d8a046e0ba629fc85d5",
+      "body_cjk_count": 9385,
+      "source": "public-ledger"
     }
   }
 }

@@ -1892,6 +1892,32 @@
       "source_sha256": "fcd3935bf66d3c905416b92f08532867c4ef9a7216795d8a046e0ba629fc85d5",
       "body_cjk_count": 9385,
       "source": "public-ledger"
+    },
+    "43ad9e60-ce91-81f8-b3e3-d08ebdc2e96c": {
+      "title": "黑暗被照亮以后，谁被迫成为证据——低照度增强的可见性分配与夜景作者性",
+      "english_title": "After Darkness Is Brightened, Who Is Forced into Evidence? Visibility Allocation and Night-Scene Authorship in Low-Light Enhancement",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Low-Light Enhancement"
+      ],
+      "date": "2026-12-18",
+      "slug": "low-light-visibility-allocation-night-authorship",
+      "last_edited_time": "2026-12-18T01:00:17.093Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-18/low-light-visibility-allocation-night-authorship.md",
+      "notion_url": "https://app.notion.com/p/43ad9e60ce9181f8b3e3d08ebdc2e96c",
+      "page_id": "43ad9e60-ce91-81f8-b3e3-d08ebdc2e96c",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-18/low-light-visibility-allocation-night-authorship/",
+      "source_sha256": "76d55602e16c8a7a4404de71b83573eb0d98a9210595fdf084e087325360fe1a",
+      "body_cjk_count": 9182,
+      "source": "public-ledger"
     }
   }
 }

@@ -906,6 +906,28 @@
       "source_path": "research/sources/2026-12-18/low-light-visibility-allocation-night-authorship.md",
       "notion_url": "https://app.notion.com/p/43ad9e60ce9181f8b3e3d08ebdc2e96c",
       "min_body_cjk": 8000
+    },
+    "43bd9e60-ce91-81f6-92bb-efee780a85c9": {
+      "title": "码率不够时，谁先从画面里消失——机器视频压缩的证据预算与边缘作者性",
+      "english_title": "When Bitrate Runs Out, Who Disappears First? Evidence Budgets and Peripheral Authorship in Machine Video Compression",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Video Coding for Machines"
+      ],
+      "date": "2026-12-19",
+      "slug": "machine-video-compression-evidence-budget",
+      "last_edited_time": "2026-12-19T01:02:08.350Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-19/machine-video-compression-evidence-budget.md",
+      "notion_url": "https://app.notion.com/p/43bd9e60ce9181f692bbefee780a85c9",
+      "min_body_cjk": 8000
     }
   }
 }

@@ -1944,6 +1944,32 @@
       "source_sha256": "a40f6335242938ea0957529e69cc0e7372be9d3960c36ccfb23d3966f43b0d50",
       "body_cjk_count": 10950,
       "source": "public-ledger"
+    },
+    "43cd9e60-ce91-8128-b3e5-ec9d0556c91d": {
+      "title": "只有能被重新定位的画面才算发生过吗——视觉SLAM的关键帧门槛与空间证词",
+      "english_title": "Only Locatable Images Count as Events? Keyframe Thresholds and Spatial Testimony in Visual SLAM",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Visual SLAM"
+      ],
+      "date": "2026-12-20",
+      "slug": "slam-keyframe-spatial-testimony",
+      "last_edited_time": "2026-12-20T00:50:10.326Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-20/slam-keyframe-spatial-testimony.md",
+      "notion_url": "https://app.notion.com/p/43cd9e60ce918128b3e5ec9d0556c91d",
+      "page_id": "43cd9e60-ce91-8128-b3e5-ec9d0556c91d",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-20/slam-keyframe-spatial-testimony/",
+      "source_sha256": "0945d1a5679428fcdba4cc86eee7b05b2f107760ec73861db91b99285461342a",
+      "body_cjk_count": 8432,
+      "source": "public-ledger"
     }
   }
 }

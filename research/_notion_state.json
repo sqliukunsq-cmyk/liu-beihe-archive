@@ -1970,6 +1970,32 @@
       "source_sha256": "0945d1a5679428fcdba4cc86eee7b05b2f107760ec73861db91b99285461342a",
       "body_cjk_count": 8432,
       "source": "public-ledger"
+    },
+    "43dd9e60-ce91-81fb-9eb0-f6e920fde2a9": {
+      "title": "边界画出来以后，谁被算作一个完整的人——视频分割的对象制度与关系作者性",
+      "english_title": "Once the Boundary Is Drawn, Who Counts as a Whole Person? Object Regimes and Relational Authorship in Video Segmentation",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Video Segmentation"
+      ],
+      "date": "2026-12-21",
+      "slug": "video-segmentation-object-regime",
+      "last_edited_time": "2026-12-21T00:53:53.357Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-21/video-segmentation-object-regime.md",
+      "notion_url": "https://app.notion.com/p/43dd9e60ce9181fb9eb0f6e920fde2a9",
+      "page_id": "43dd9e60-ce91-81fb-9eb0-f6e920fde2a9",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-21/video-segmentation-object-regime/",
+      "source_sha256": "bc236da78e56b2789bcf5358fb9fcbf516d211483c150044b4027a8e97c57949",
+      "body_cjk_count": 8106,
+      "source": "public-ledger"
     }
   }
 }

@@ -950,6 +950,28 @@
       "source_path": "research/sources/2026-12-20/slam-keyframe-spatial-testimony.md",
       "notion_url": "https://app.notion.com/p/43cd9e60ce918128b3e5ec9d0556c91d",
       "min_body_cjk": 8000
+    },
+    "43dd9e60-ce91-81fb-9eb0-f6e920fde2a9": {
+      "title": "边界画出来以后，谁被算作一个完整的人——视频分割的对象制度与关系作者性",
+      "english_title": "Once the Boundary Is Drawn, Who Counts as a Whole Person? Object Regimes and Relational Authorship in Video Segmentation",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Video Segmentation"
+      ],
+      "date": "2026-12-21",
+      "slug": "video-segmentation-object-regime",
+      "last_edited_time": "2026-12-21T00:53:53.357Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-21/video-segmentation-object-regime.md",
+      "notion_url": "https://app.notion.com/p/43dd9e60ce9181fb9eb0f6e920fde2a9",
+      "min_body_cjk": 8000
     }
   }
 }

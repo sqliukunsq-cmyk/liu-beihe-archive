@@ -972,6 +972,28 @@
       "source_path": "research/sources/2026-12-21/video-segmentation-object-regime.md",
       "notion_url": "https://app.notion.com/p/43dd9e60ce9181fb9eb0f6e920fde2a9",
       "min_body_cjk": 8000
+    },
+    "43ed9e60-ce91-81b7-a477-f033e036aab1": {
+      "title": "骨架被识别以后，表演还属于身体吗——人体姿态估计的关节证词与动作作者性",
+      "english_title": "After the Skeleton Is Recognized, Does Performance Still Belong to the Body? Joint Testimony and Motion Authorship in Human Pose Estimation",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Human Pose Estimation"
+      ],
+      "date": "2026-12-22",
+      "slug": "human-pose-joint-testimony",
+      "last_edited_time": "2026-12-22T00:21:39.482Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-22/human-pose-joint-testimony.md",
+      "notion_url": "https://app.notion.com/p/43ed9e60ce9181b7a477f033e036aab1",
+      "min_body_cjk": 8000
     }
   }
 }

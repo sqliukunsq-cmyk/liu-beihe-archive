@@ -1996,6 +1996,32 @@
       "source_sha256": "bc236da78e56b2789bcf5358fb9fcbf516d211483c150044b4027a8e97c57949",
       "body_cjk_count": 8106,
       "source": "public-ledger"
+    },
+    "43ed9e60-ce91-81b7-a477-f033e036aab1": {
+      "title": "骨架被识别以后，表演还属于身体吗——人体姿态估计的关节证词与动作作者性",
+      "english_title": "After the Skeleton Is Recognized, Does Performance Still Belong to the Body? Joint Testimony and Motion Authorship in Human Pose Estimation",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Human Pose Estimation"
+      ],
+      "date": "2026-12-22",
+      "slug": "human-pose-joint-testimony",
+      "last_edited_time": "2026-12-22T00:21:39.482Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-22/human-pose-joint-testimony.md",
+      "notion_url": "https://app.notion.com/p/43ed9e60ce9181b7a477f033e036aab1",
+      "page_id": "43ed9e60-ce91-81b7-a477-f033e036aab1",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-22/human-pose-joint-testimony/",
+      "source_sha256": "3362005d1cd628bae43ce048e3f9dc1e94223b5f06bc72ad203ebd525db92adc",
+      "body_cjk_count": 8417,
+      "source": "public-ledger"
     }
   }
 }

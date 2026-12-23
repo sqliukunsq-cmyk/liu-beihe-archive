@@ -2022,6 +2022,32 @@
       "source_sha256": "3362005d1cd628bae43ce048e3f9dc1e94223b5f06bc72ad203ebd525db92adc",
       "body_cjk_count": 8417,
       "source": "public-ledger"
+    },
+    "43fd9e60-ce91-81cd-9d55-cc832a2f1e5d": {
+      "title": "文字被读出来以后，画面还保留它的口音吗——场景文字识别的语言证词与排版作者性",
+      "english_title": "After Text Is Read, Does the Image Keep Its Accent? Language Testimony and Typographic Authorship in Scene Text Recognition",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Scene Text Recognition"
+      ],
+      "date": "2026-12-23",
+      "slug": "scene-text-language-testimony",
+      "last_edited_time": "2026-12-23T00:29:33.518Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-23/scene-text-language-testimony.md",
+      "notion_url": "https://app.notion.com/p/43fd9e60ce9181cd9d55cc832a2f1e5d",
+      "page_id": "43fd9e60-ce91-81cd-9d55-cc832a2f1e5d",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-23/scene-text-language-testimony/",
+      "source_sha256": "f7b3e7a57f463ed428120e8bb32c2211e8bc3bf2bfc529e5f11d779a73485478",
+      "body_cjk_count": 8752,
+      "source": "public-ledger"
     }
   }
 }

@@ -994,6 +994,28 @@
       "source_path": "research/sources/2026-12-22/human-pose-joint-testimony.md",
       "notion_url": "https://app.notion.com/p/43ed9e60ce9181b7a477f033e036aab1",
       "min_body_cjk": 8000
+    },
+    "43fd9e60-ce91-81cd-9d55-cc832a2f1e5d": {
+      "title": "文字被读出来以后，画面还保留它的口音吗——场景文字识别的语言证词与排版作者性",
+      "english_title": "After Text Is Read, Does the Image Keep Its Accent? Language Testimony and Typographic Authorship in Scene Text Recognition",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Scene Text Recognition"
+      ],
+      "date": "2026-12-23",
+      "slug": "scene-text-language-testimony",
+      "last_edited_time": "2026-12-23T00:29:33.518Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-23/scene-text-language-testimony.md",
+      "notion_url": "https://app.notion.com/p/43fd9e60ce9181cd9d55cc832a2f1e5d",
+      "min_body_cjk": 8000
     }
   }
 }

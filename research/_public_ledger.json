@@ -1016,6 +1016,28 @@
       "source_path": "research/sources/2026-12-23/scene-text-language-testimony.md",
       "notion_url": "https://app.notion.com/p/43fd9e60ce9181cd9d55cc832a2f1e5d",
       "min_body_cjk": 8000
+    },
+    "440d9e60-ce91-81a2-8304-f3e8259e770a": {
+      "title": "高光转过去以后，哪里还是同一个表面——偏振成像与电影的表面证据",
+      "english_title": "After the Highlight Turns, What Still Counts as the Same Surface? Polarimetric Imaging and Surface Evidence in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Polarimetric Imaging"
+      ],
+      "date": "2026-12-24",
+      "slug": "polarimetric-surface-evidence",
+      "last_edited_time": "2026-12-24T00:29:23.197Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-24/polarimetric-surface-evidence.md",
+      "notion_url": "https://app.notion.com/p/440d9e60ce9181a28304f3e8259e770a",
+      "min_body_cjk": 8000
     }
   }
 }

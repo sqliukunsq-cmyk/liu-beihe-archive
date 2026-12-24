@@ -2048,6 +2048,32 @@
       "source_sha256": "f7b3e7a57f463ed428120e8bb32c2211e8bc3bf2bfc529e5f11d779a73485478",
       "body_cjk_count": 8752,
       "source": "public-ledger"
+    },
+    "440d9e60-ce91-81a2-8304-f3e8259e770a": {
+      "title": "高光转过去以后，哪里还是同一个表面——偏振成像与电影的表面证据",
+      "english_title": "After the Highlight Turns, What Still Counts as the Same Surface? Polarimetric Imaging and Surface Evidence in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Polarimetric Imaging"
+      ],
+      "date": "2026-12-24",
+      "slug": "polarimetric-surface-evidence",
+      "last_edited_time": "2026-12-24T00:29:23.197Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-24/polarimetric-surface-evidence.md",
+      "notion_url": "https://app.notion.com/p/440d9e60ce9181a28304f3e8259e770a",
+      "page_id": "440d9e60-ce91-81a2-8304-f3e8259e770a",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-24/polarimetric-surface-evidence/",
+      "source_sha256": "00c03c3ec6372c117addd0a78c5c2094454b5e33e0440de3883c10e69a767886",
+      "body_cjk_count": 9719,
+      "source": "public-ledger"
     }
   }
 }

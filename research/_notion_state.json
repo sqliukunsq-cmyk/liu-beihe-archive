@@ -2074,6 +2074,32 @@
       "source_sha256": "00c03c3ec6372c117addd0a78c5c2094454b5e33e0440de3883c10e69a767886",
       "body_cjk_count": 9719,
       "source": "public-ledger"
+    },
+    "441d9e60-ce91-812e-820e-f4b3753e3a08": {
+      "title": "同一个房间里，观众站在门的哪一边——视觉声学匹配与电影的听者位置",
+      "english_title": "Which Side of the Door Is the Audience On? Visual Acoustic Matching and the Listener’s Position in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Visual Acoustic Matching"
+      ],
+      "date": "2026-12-25",
+      "slug": "acoustic-matching-listener-position",
+      "last_edited_time": "2026-12-25T00:20:39.760Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-25/acoustic-matching-listener-position.md",
+      "notion_url": "https://app.notion.com/p/441d9e60ce91812e820ef4b3753e3a08",
+      "page_id": "441d9e60-ce91-812e-820e-f4b3753e3a08",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-25/acoustic-matching-listener-position/",
+      "source_sha256": "6045cd24c472c480e67efafbddcf5c18c7f5188c5acac76065cd61726266f7ff",
+      "body_cjk_count": 8559,
+      "source": "public-ledger"
     }
   }
 }

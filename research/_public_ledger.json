@@ -1060,6 +1060,28 @@
       "source_path": "research/sources/2026-12-25/acoustic-matching-listener-position.md",
       "notion_url": "https://app.notion.com/p/441d9e60ce91812e820ef4b3753e3a08",
       "min_body_cjk": 8000
+    },
+    "442d9e60-ce91-812f-ba63-d5f3eec2085e": {
+      "title": "热迹比人物多留了几秒——红外热像、图像融合与电影的因果判断",
+      "english_title": "When a Thermal Trace Outlasts a Person: Infrared Imaging, Image Fusion, and Causal Judgment in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Thermal Imaging"
+      ],
+      "date": "2026-12-26",
+      "slug": "thermal-traces-film-evidence",
+      "last_edited_time": "2026-12-26T00:11:47.645Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-26/thermal-traces-film-evidence.md",
+      "notion_url": "https://app.notion.com/p/442d9e60ce91812fba63d5f3eec2085e",
+      "min_body_cjk": 8000
     }
   }
 }

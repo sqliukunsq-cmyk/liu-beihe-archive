@@ -2100,6 +2100,32 @@
       "source_sha256": "6045cd24c472c480e67efafbddcf5c18c7f5188c5acac76065cd61726266f7ff",
       "body_cjk_count": 8559,
       "source": "public-ledger"
+    },
+    "442d9e60-ce91-812f-ba63-d5f3eec2085e": {
+      "title": "热迹比人物多留了几秒——红外热像、图像融合与电影的因果判断",
+      "english_title": "When a Thermal Trace Outlasts a Person: Infrared Imaging, Image Fusion, and Causal Judgment in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Thermal Imaging"
+      ],
+      "date": "2026-12-26",
+      "slug": "thermal-traces-film-evidence",
+      "last_edited_time": "2026-12-26T00:11:47.645Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-26/thermal-traces-film-evidence.md",
+      "notion_url": "https://app.notion.com/p/442d9e60ce91812fba63d5f3eec2085e",
+      "page_id": "442d9e60-ce91-812f-ba63-d5f3eec2085e",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-26/thermal-traces-film-evidence/",
+      "source_sha256": "e9f7907581f5e73e84d63896fc1453e426c8f3f49d75314c3822f1b8237a82e4",
+      "body_cjk_count": 8838,
+      "source": "public-ledger"
     }
   }
 }

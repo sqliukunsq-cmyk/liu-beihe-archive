@@ -2126,6 +2126,32 @@
       "source_sha256": "e9f7907581f5e73e84d63896fc1453e426c8f3f49d75314c3822f1b8237a82e4",
       "body_cjk_count": 8838,
       "source": "public-ledger"
+    },
+    "443d9e60-ce91-81eb-91d9-cc94e25ee84f": {
+      "title": "两张街景之间发生了什么——重拍、变化检测与电影的时间证据",
+      "english_title": "What Happened Between Two Street Views? Rephotography, Change Detection, and Temporal Evidence in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Change Detection"
+      ],
+      "date": "2026-12-27",
+      "slug": "street-change-rephotography-evidence",
+      "last_edited_time": "2026-12-27T00:53:35.115Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-27/street-change-rephotography-evidence.md",
+      "notion_url": "https://app.notion.com/p/443d9e60ce9181eb91d9cc94e25ee84f",
+      "page_id": "443d9e60-ce91-81eb-91d9-cc94e25ee84f",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-27/street-change-rephotography-evidence/",
+      "source_sha256": "986c76843368c6388c83b278147bda6ece4ec34af4465cbf3a3c4fcd3c329890",
+      "body_cjk_count": 8427,
+      "source": "public-ledger"
     }
   }
 }

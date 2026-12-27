@@ -1082,6 +1082,28 @@
       "source_path": "research/sources/2026-12-26/thermal-traces-film-evidence.md",
       "notion_url": "https://app.notion.com/p/442d9e60ce91812fba63d5f3eec2085e",
       "min_body_cjk": 8000
+    },
+    "443d9e60-ce91-81eb-91d9-cc94e25ee84f": {
+      "title": "两张街景之间发生了什么——重拍、变化检测与电影的时间证据",
+      "english_title": "What Happened Between Two Street Views? Rephotography, Change Detection, and Temporal Evidence in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Change Detection"
+      ],
+      "date": "2026-12-27",
+      "slug": "street-change-rephotography-evidence",
+      "last_edited_time": "2026-12-27T00:53:35.115Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-27/street-change-rephotography-evidence.md",
+      "notion_url": "https://app.notion.com/p/443d9e60ce9181eb91d9cc94e25ee84f",
+      "min_body_cjk": 8000
     }
   }
 }

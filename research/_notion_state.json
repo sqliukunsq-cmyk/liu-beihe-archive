@@ -2152,6 +2152,32 @@
       "source_sha256": "986c76843368c6388c83b278147bda6ece4ec34af4465cbf3a3c4fcd3c329890",
       "body_cjk_count": 8427,
       "source": "public-ledger"
+    },
+    "444d9e60-ce91-8168-87dd-c43e729a829a": {
+      "title": "镜头里没有动物，林地就空了吗——相机陷阱、漏检与电影的非人类时间",
+      "english_title": "When the Camera Sees No Animal: Camera Traps, Imperfect Detection, and Nonhuman Time in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Camera Traps"
+      ],
+      "date": "2026-12-28",
+      "slug": "camera-traps-nondetection-cinema",
+      "last_edited_time": "2026-12-28T00:21:30.583Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-28/camera-traps-nondetection-cinema.md",
+      "notion_url": "https://app.notion.com/p/444d9e60ce91816887ddc43e729a829a",
+      "page_id": "444d9e60-ce91-8168-87dd-c43e729a829a",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-28/camera-traps-nondetection-cinema/",
+      "source_sha256": "8976cdc6da0c8082484f73efa1ea8dd948f2f858903ae09c292ebbff6f284492",
+      "body_cjk_count": 8258,
+      "source": "public-ledger"
     }
   }
 }

@@ -2178,6 +2178,32 @@
       "source_sha256": "8976cdc6da0c8082484f73efa1ea8dd948f2f858903ae09c292ebbff6f284492",
       "body_cjk_count": 8258,
       "source": "public-ledger"
+    },
+    "445d9e60-ce91-81a2-b4ea-d5b030d2ca31": {
+      "title": "把人从帘子后面抠出来，风还在原来的房间吗——数字抠像、混合像素与电影的共同在场",
+      "english_title": "When the Figure Leaves the Curtain: Digital Matting, Mixed Pixels, and Cinematic Co-presence",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Digital Matting"
+      ],
+      "date": "2026-12-29",
+      "slug": "digital-matting-cinematic-copresence",
+      "last_edited_time": "2026-12-29T00:13:07.406Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-29/digital-matting-cinematic-copresence.md",
+      "notion_url": "https://app.notion.com/p/445d9e60ce9181a2b4ead5b030d2ca31",
+      "page_id": "445d9e60-ce91-81a2-b4ea-d5b030d2ca31",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-29/digital-matting-cinematic-copresence/",
+      "source_sha256": "6a1cce1d38fb363788cf4fc0dded90acaf9d46065fbf1760805b6daf91fc926a",
+      "body_cjk_count": 8117,
+      "source": "public-ledger"
     }
   }
 }

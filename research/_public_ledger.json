@@ -1148,6 +1148,28 @@
       "source_path": "research/sources/2026-12-29/digital-matting-cinematic-copresence.md",
       "notion_url": "https://app.notion.com/p/445d9e60ce9181a2b4ead5b030d2ca31",
       "min_body_cjk": 8000
+    },
+    "446d9e60-ce91-81e7-8634-cc6ca00ebd92": {
+      "title": "轮子看起来在倒转，机器真的换向了吗——时间混叠与电影的方向证据",
+      "english_title": "When a Wheel Appears to Reverse: Temporal Aliasing and Evidence of Direction in Cinema",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Temporal Aliasing"
+      ],
+      "date": "2026-12-30",
+      "slug": "temporal-aliasing-direction-evidence",
+      "status": "Ready",
+      "last_edited_time": "2026-12-30T00:32:45.703Z",
+      "source_path": "research/sources/2026-12-30/temporal-aliasing-direction-evidence.md",
+      "notion_url": "https://app.notion.com/p/446d9e60ce9181e78634cc6ca00ebd92",
+      "min_body_cjk": 8000
     }
   }
 }

@@ -1170,6 +1170,28 @@
       "source_path": "research/sources/2026-12-30/temporal-aliasing-direction-evidence.md",
       "notion_url": "https://app.notion.com/p/446d9e60ce9181e78634cc6ca00ebd92",
       "min_body_cjk": 8000
+    },
+    "447d9e60-ce91-81cd-bed6-f35b778773a3": {
+      "title": "同一个夜景，为什么有人没看见那扇门——色调映射与电影的放映条件",
+      "english_title": "Why the Door Disappears on Some Screens: Tone Mapping and the Conditions of Cinematic Exhibition",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Tone Mapping"
+      ],
+      "date": "2026-12-31",
+      "slug": "tone-mapping-cinematic-exhibition",
+      "status": "Ready",
+      "last_edited_time": "2026-12-31T00:25:05.219Z",
+      "source_path": "research/sources/2026-12-31/tone-mapping-cinematic-exhibition.md",
+      "notion_url": "https://app.notion.com/p/447d9e60ce9181cdbed6f35b778773a3",
+      "min_body_cjk": 8000
     }
   }
 }

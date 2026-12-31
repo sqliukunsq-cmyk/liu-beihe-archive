@@ -2230,6 +2230,32 @@
       "source_sha256": "9e7260a4d705147a2fd97b9752a7d5fdf3a42d14a058908e8e25eb31b576753d",
       "body_cjk_count": 8226,
       "source": "public-ledger"
+    },
+    "447d9e60-ce91-81cd-bed6-f35b778773a3": {
+      "title": "同一个夜景，为什么有人没看见那扇门——色调映射与电影的放映条件",
+      "english_title": "Why the Door Disappears on Some Screens: Tone Mapping and the Conditions of Cinematic Exhibition",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Tone Mapping"
+      ],
+      "date": "2026-12-31",
+      "slug": "tone-mapping-cinematic-exhibition",
+      "last_edited_time": "2026-12-31T00:25:05.219Z",
+      "status": "Ready",
+      "source_path": "research/sources/2026-12-31/tone-mapping-cinematic-exhibition.md",
+      "notion_url": "https://app.notion.com/p/447d9e60ce9181cdbed6f35b778773a3",
+      "page_id": "447d9e60-ce91-81cd-bed6-f35b778773a3",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2026-12-31/tone-mapping-cinematic-exhibition/",
+      "source_sha256": "916efcb311f2251cade3fa835e9e6cb9c4eda05f0fab13c8cb506e574b148677",
+      "body_cjk_count": 8170,
+      "source": "public-ledger"
     }
   }
 }

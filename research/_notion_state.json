@@ -2256,6 +2256,32 @@
       "source_sha256": "916efcb311f2251cade3fa835e9e6cb9c4eda05f0fab13c8cb506e574b148677",
       "body_cjk_count": 8170,
       "source": "public-ledger"
+    },
+    "448d9e60-ce91-8157-bf5d-f5c2a0f5bf83": {
+      "title": "全景已经拼好，桥上的人曾同时在场吗——图像拼接、采集时差与电影的证词",
+      "english_title": "Who Was on the Bridge at the Same Time? Image Stitching, Capture Offsets, and Cinematic Testimony",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Image Stitching"
+      ],
+      "date": "2027-01-01",
+      "slug": "panorama-stitching-capture-time",
+      "last_edited_time": "2027-01-01T00:12:40.152Z",
+      "status": "Ready",
+      "source_path": "research/sources/2027-01-01/panorama-stitching-capture-time.md",
+      "notion_url": "https://app.notion.com/p/448d9e60ce918157bf5df5c2a0f5bf83",
+      "page_id": "448d9e60-ce91-8157-bf5d-f5c2a0f5bf83",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2027-01-01/panorama-stitching-capture-time/",
+      "source_sha256": "cd3987ce4a25d3bbd86e3db6b4373321e58a058509e6135885e5611db8e45348",
+      "body_cjk_count": 8751,
+      "source": "public-ledger"
     }
   }
 }

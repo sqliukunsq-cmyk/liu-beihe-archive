@@ -1192,6 +1192,28 @@
       "source_path": "research/sources/2026-12-31/tone-mapping-cinematic-exhibition.md",
       "notion_url": "https://app.notion.com/p/447d9e60ce9181cdbed6f35b778773a3",
       "min_body_cjk": 8000
+    },
+    "448d9e60-ce91-8157-bf5d-f5c2a0f5bf83": {
+      "title": "全景已经拼好，桥上的人曾同时在场吗——图像拼接、采集时差与电影的证词",
+      "english_title": "Who Was on the Bridge at the Same Time? Image Stitching, Capture Offsets, and Cinematic Testimony",
+      "category": "Core Theory",
+      "keywords": [
+        "Post-Camera Cinema",
+        "Machine Seeing",
+        "Authorship",
+        "Synthetic Witnessing",
+        "Visual Evidence",
+        "Nonhuman Salience",
+        "Cultural Compression",
+        "Image Stitching"
+      ],
+      "date": "2027-01-01",
+      "slug": "panorama-stitching-capture-time",
+      "status": "Ready",
+      "last_edited_time": "2027-01-01T00:12:40.152Z",
+      "source_path": "research/sources/2027-01-01/panorama-stitching-capture-time.md",
+      "notion_url": "https://app.notion.com/p/448d9e60ce918157bf5df5c2a0f5bf83",
+      "min_body_cjk": 8000
     }
   }
 }

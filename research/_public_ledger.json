@@ -1214,6 +1214,26 @@
       "source_path": "research/sources/2027-01-01/panorama-stitching-capture-time.md",
       "notion_url": "https://app.notion.com/p/448d9e60ce918157bf5df5c2a0f5bf83",
       "min_body_cjk": 8000
+    },
+    "449d9e60-ce91-8168-b2d6-ee9db5e03cdc": {
+      "title": "在观众听见答案之前——口述影像、揭示时机与电影的知情分配",
+      "english_title": "Before the Audience Hears the Answer: Audio Description and the Timing of Cinematic Disclosure",
+      "category": "Core Theory",
+      "keywords": [
+        "Audio Description",
+        "Accessible Filmmaking",
+        "Authorship",
+        "Visual Evidence",
+        "Machine Seeing",
+        "Timing of Disclosure"
+      ],
+      "date": "2027-01-02",
+      "slug": "audio-description-disclosure-timing",
+      "status": "Ready",
+      "last_edited_time": "2027-01-02T00:56:32.859Z",
+      "source_path": "research/sources/2027-01-02/audio-description-disclosure-timing.md",
+      "notion_url": "https://app.notion.com/p/449d9e60ce918168b2d6ee9db5e03cdc",
+      "min_body_cjk": 8000
     }
   }
 }

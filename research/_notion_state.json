@@ -2282,6 +2282,30 @@
       "source_sha256": "cd3987ce4a25d3bbd86e3db6b4373321e58a058509e6135885e5611db8e45348",
       "body_cjk_count": 8751,
       "source": "public-ledger"
+    },
+    "449d9e60-ce91-8168-b2d6-ee9db5e03cdc": {
+      "title": "在观众听见答案之前——口述影像、揭示时机与电影的知情分配",
+      "english_title": "Before the Audience Hears the Answer: Audio Description and the Timing of Cinematic Disclosure",
+      "category": "Core Theory",
+      "keywords": [
+        "Audio Description",
+        "Accessible Filmmaking",
+        "Authorship",
+        "Visual Evidence",
+        "Machine Seeing",
+        "Timing of Disclosure"
+      ],
+      "date": "2027-01-02",
+      "slug": "audio-description-disclosure-timing",
+      "last_edited_time": "2027-01-02T00:56:32.859Z",
+      "status": "Ready",
+      "source_path": "research/sources/2027-01-02/audio-description-disclosure-timing.md",
+      "notion_url": "https://app.notion.com/p/449d9e60ce918168b2d6ee9db5e03cdc",
+      "page_id": "449d9e60-ce91-8168-b2d6-ee9db5e03cdc",
+      "url": "https://sqliukunsq-cmyk.github.io/liu-beihe-archive/research/2027-01-02/audio-description-disclosure-timing/",
+      "source_sha256": "abcefd7a47c479a962c6c3995f6b9f68573d386999203f91cea689e5f58a415b",
+      "body_cjk_count": 8354,
+      "source": "public-ledger"
     }
   }
 }
